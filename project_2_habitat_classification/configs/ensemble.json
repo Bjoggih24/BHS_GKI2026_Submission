@@ -1,0 +1,33 @@
+{
+  "feature_version": "v3",
+  "models": [
+    {
+      "type": "tabular",
+      "name": "extratrees",
+      "model_path": "extratrees/model.joblib",
+      "weight": 0.25
+    },
+    {
+      "type": "cnn",
+      "name": "small_cnn",
+      "model_path": "small_cnn/model.pt",
+      "weight": 0.31695085763931274,
+      "arch": "small_cnn",
+      "norm_path": "small_cnn/norm.npz"
+    },
+    {
+      "type": "tabular",
+      "name": "lgbm",
+      "model_path": "lgbm/model.joblib",
+      "weight": 0.27714061737060547
+    },
+    {
+      "type": "tabular",
+      "name": "torch_mlp",
+      "model_path": "torch_mlp/model.pt",
+      "weight": 0.1559084802865982
+    }
+  ],
+  "note": "Greedy forward selection + coord ascent",
+  "internal_weighted_f1": 0.4105493049215633
+}
